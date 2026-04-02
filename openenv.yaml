@@ -1,0 +1,11 @@
+spec_version: "1.0"
+name: "email_spam_env"
+version: "0.1.0"
+description: "Email classification environment for AI agents."
+entrypoint: "env.py"
+env_spec:
+  observation_type: "text"
+  action_space: ["spam", "not spam"]
+evaluation:
+  grader_file: "grader.py"
+  baseline_file: "baseline.py"
